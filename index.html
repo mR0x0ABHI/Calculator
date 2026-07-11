@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <hr>
+
+  <header>
+  <h1 id = "heading">CALCULATOR</h1>
+  </header> 
+
+  <hr>
+
+  <main>
+   <div class="border">
+   <input type="text" id="result" placeholder="0" disabled>
+   <div id="buttons">
+    <button id="c" onclick="
+      currentInput='' 
+      document.querySelector('#result').value = currentInput;
+    ">C</button>
+    <button id="1" onclick="
+      currentInput+='1' 
+      document.querySelector('#result').value = currentInput;
+    ">1</button>
+    <button id="2" onclick="
+      currentInput+='2' 
+      document.querySelector('#result').value = currentInput;
+    ">2</button>
+    <button id="add" onclick="
+      currentInput+='+' 
+      document.querySelector('#result').value = currentInput;
+    ">+</button>
+    <button id="3" onclick="
+      currentInput+='3' 
+      document.querySelector('#result').value = currentInput;
+    ">3</button>
+    <button id="4" onclick="
+      currentInput+='4' 
+      document.querySelector('#result').value = currentInput;
+    ">4</button>
+    <button id="subtract" onclick="
+      currentInput+='-' 
+      document.querySelector('#result').value = currentInput;
+    ">-</button>
+    <button id="5" onclick="
+      currentInput+='5' 
+      document.querySelector('#result').value = currentInput;
+    ">5</button>
+    <button id="6" onclick="
+      currentInput+='6' 
+      document.querySelector('#result').value = currentInput;
+    ">6</button>
+    <button id="mult" onclick="
+      currentInput+='*' 
+      document.querySelector('#result').value = currentInput;
+    ">*</button>
+    <button id="7" onclick="
+      currentInput+='7' 
+      document.querySelector('#result').value = currentInput;
+    ">7</button>
+    <button id="8" onclick="
+      currentInput+='8' 
+      document.querySelector('#result').value = currentInput;
+    ">8</button>
+    <button id="divide" onclick="
+      currentInput+='/' 
+      document.querySelector('#result').value = currentInput;
+    ">/</button>
+    <button id="equals" onclick="
+      currentInput=eval(currentInput) 
+      document.querySelector('#result').value = currentInput;
+    ">=</button>
+    <button id="9" onclick="
+      currentInput+='9' 
+      document.querySelector('#result').value = currentInput;
+    ">9</button>
+    <button id="0" onclick="
+      currentInput+='0' 
+      document.querySelector('#result').value = currentInput;
+    ">0</button>
+    <button id="decimal" onclick="
+      currentInput+='.' 
+      document.querySelector('#result').value = currentInput;
+    ">.</button>
+   </div>
+   </div>
+  </main>
+
+  <footer>
+    <p>this a copyright text &copy 2026</p>
+  </footer>
+  <script>
+    let currentInput = '';
+    document.querySelector('#result').value = currentInput;
+  </script>
+</body>
+</html>
